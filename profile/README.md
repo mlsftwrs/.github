@@ -11,9 +11,7 @@
 
 ## About
 
-`ml.sftwrs` builds research software, compact language models, datasets, and verifiable AI systems with a focus on low-resource West African languages, edge deployment, and dependable multi-agent systems. Active projects are indexed at **[mlsftwrs.web.app](https://mlsftwrs.web.app)**.
-
-We collaborate with **[RobotsMali](https://seben.robotsmali.org)** as a complementary, auxiliary partner on Malian language tooling and open data infrastructure.
+`ml.sftwrs` is a niche R&D and moonshot group within **[RobotsMali](https://robotsmali.org)**, operating as an auxiliary unit dedicated to high-ambition, frontier problems in Generative AI, Edge AI, Robotics, and Systems Engineering. We build research software, compact language models for extremely low-resource West African languages, open datasets, and verifiable multi-agent systems. Active projects are indexed at **[mlsftwrs.web.app](https://mlsftwrs.web.app)**.
 
 ## Active Projects
 
